@@ -65,3 +65,7 @@ GitHub: [@Kyomuhendo-Isihaka](https://github.com/Kyomuhendo-Isihaka)
 ---
 
 > Technology built around real-world problems.
+
+## Nutrition API validation
+
+Use synthetic measurements to check reference dataset boundaries, missing values and invalid units. Compare calculated outputs against independently verified reference cases. Record dataset versions and avoid using identifiable child records. Screening outputs are not a substitute for clinical assessment.
